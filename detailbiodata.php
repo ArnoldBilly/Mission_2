@@ -1,7 +1,6 @@
 <?php
-// detail.php
 include "koneksi-db.php";
-$nim = $_GET['nim'];  // ambil id dari link
+$nim = $_GET['nim'];
 $result = $koneksi->query("SELECT * FROM biodata WHERE nim=$nim");
 $data = $result->fetch_assoc();
 
